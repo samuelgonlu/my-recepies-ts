@@ -1,14 +1,18 @@
 <h3>Selecciona ingredientes</h3>
 
-<div *ngFor="let i of ingredients">
-  <label>
-    <input type="checkbox" (change)="toggle(i.id)" />
-    {{ i.name }}
-  </label>
+<div class="in-list-main">
+  <div *ngFor="let i of ingredients" class="in-list">
+    <label>
+      <input type="checkbox" (change)="toggle(i.id)" />
+      {{ i.name }}
+    </label>
+  </div>
+</div>
+<div class="btn-div">
+  <button
+    (click)="submit()"
+    [disabled]="selected.length < 2 || selected.length > 5">
+    Buscar recetas
+  </button>
 </div>
 
-<button
-  (click)="submit()"
-  [disabled]="selected.length < 2 || selected.length > 5">
-  Buscar recetas
-</button>
