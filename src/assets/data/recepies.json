@@ -30,7 +30,7 @@
         "ingredients": [
           { "ingredientId": 1, "quantity": 100 },
           { "ingredientId": 6, "quantity": 4 },
-          { "ingredientId": 8, "quantity": 2 }
+          { "ingredientId": 8, "quantity": 100 }
         ]
       },{
         "id": 3,

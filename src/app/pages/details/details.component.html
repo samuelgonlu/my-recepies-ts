@@ -1,6 +1,32 @@
-<div *ngIf="recipe">
-    <h2>{{ recipe.name }}</h2>
-    <img [src]="recipe.image" width="300" />
-    <p>{{ recipe.instructions }}</p>
+<a routerLink="/">⬅ Volver</a>
+
+<h2>{{ recipe.name }}</h2>
+
+<img [src]="recipe.image" alt="{{ recipe.name }}" />
+
+<p>{{ recipe.instructions }}</p>
+
+<hr />
+
+<h3>Ingredientes</h3>
+
+<ul>
+  <li *ngFor="let item of caloriesByIngredient">
+    {{ item.name }} – {{ item.quantity }} {{item.unit}}
+  </li>
+</ul>
+
+<h3>Total: {{ totalCalories }} kcal</h3>
+
+<h3>Distribución calórica</h3>
+
+<div class="chart">
+  <div
+    class="bar"
+    *ngFor="let item of caloriesByIngredient"
+    [style.width.%]="(item.calories / totalCalories) * 100"
+  >
+  {{ item.name }} – {{ item.calories }} kcal ({{ ((item.calories / totalCalories) * 100) | number:'1.2-2' }}%)
+
   </div>
-  
+</div>
