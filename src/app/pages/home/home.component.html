@@ -1,0 +1,6 @@
+<app-ingredients (search)="onSearch($event)"></app-ingredients>
+
+<div *ngFor="let r of recipes" (click)="goTo(r.id)">
+  <img [src]="r.image" width="150" />
+  <h4>{{ r.name }}</h4>
+</div>

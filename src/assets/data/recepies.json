@@ -17,9 +17,9 @@
         "image": "assets/images/recepies/flautas.webp",
         "instructions": "Cocina 200g de pollo, agrega el pollo desebrado en tortilla y envuelve, y dora la tortilla en aceite",
         "ingredients": [
-          { "ingredientId": 5, "quantity": "200" },
-          { "ingredientId": 6, "quantity": "4" },
-          { "ingredientId": 7, "quantity": "2" }
+          { "ingredientId": 5, "quantity": 200 },
+          { "ingredientId": 6, "quantity": 4 },
+          { "ingredientId": 7, "quantity": 2 }
         ]
       },
       {
@@ -28,9 +28,9 @@
         "image": "assets/images/recepies/quesadillas.webp",
         "instructions": "Agrega jamon y queso a la tortilla y calienta",
         "ingredients": [
-          { "ingredientId": 1, "quantity": "100" },
-          { "ingredientId": 6, "quantity": "4" },
-          { "ingredientId": 7, "quantity": "2" }
+          { "ingredientId": 1, "quantity": 100 },
+          { "ingredientId": 6, "quantity": 4 },
+          { "ingredientId": 8, "quantity": 2 }
         ]
       },{
         "id": 3,
@@ -38,9 +38,9 @@
         "image": "assets/images/recepies/espagueti.avif",
         "instructions": "Prepara salsa de tomate, cocina la pasta italiana y agrega la carne molida ",
         "ingredients": [
-          { "ingredientId": 2, "quantity": "100" },
-          { "ingredientId": 3, "quantity": "200" },
-          { "ingredientId": 4, "quantity": "100" }
+          { "ingredientId": 2, "quantity": 100 },
+          { "ingredientId": 3, "quantity": 200 },
+          { "ingredientId": 4, "quantity": 100 }
         ]
       }
     ]
