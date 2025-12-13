@@ -5,6 +5,8 @@ import { IngredientsComponent } from '../../components/ingredients/ingredients.c
 import { RecipeService } from '../../services/recipe.service';
 import { Recipe } from '../../models/recipe.model';
 
+import { FavoritesService } from '../../services/favorites.service';
+
 @Component({
   selector: 'app-home',
   standalone: true,
@@ -18,7 +20,8 @@ export class HomeComponent {
 
   constructor(
     private recipeService: RecipeService,
-    private router: Router
+    private router: Router,
+    private favoritesService: FavoritesService
   ) {}
 
   onSearch(ids: number[]) {
@@ -29,4 +32,13 @@ export class HomeComponent {
   goTo(id: number) {
     this.router.navigate(['/recipe', id]);
   }
+
+  toggleFavorite(recipeId: number) {
+    this.favoritesService.toggle(recipeId);
+  }
+  
+  isFavorite(recipeId: number): boolean {
+    return this.favoritesService.isFavorite(recipeId);
+  }
+  
 }

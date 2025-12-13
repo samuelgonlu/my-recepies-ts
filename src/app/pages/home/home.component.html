@@ -4,3 +4,9 @@
   <img [src]="r.image" width="150" />
   <h4>{{ r.name }}</h4>
 </div>
+
+<div *ngFor="let recipe of recipes">
+    <button (click)="toggleFavorite(recipe.id)">
+      {{ isFavorite(recipe.id) ? '❤️ Quitar favorito' : '🤍 Guardar favorito' }}
+    </button>
+  </div>
