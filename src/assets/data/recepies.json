@@ -1,0 +1,48 @@
+{
+    "ingredients": [
+      { "id": 1, "name": "Jamon", "calories": 458, "portion": 100, "typeQ": "gr", "image": "assets/images/ingredients/jamon.webp"},
+      { "id": 2, "name": "Carne molida", "calories": 250, "portion": 100, "typeQ": "gr", "image": "assets/images/ingredients/carne.jpg"},
+      { "id": 3, "name": "Tomate", "calories": 70, "portion": 100, "typeQ": "gr", "image": "assets/images/ingredients/tomate.jpg"},
+      { "id": 4, "name": "Pasta italiana", "calories": 150, "portion": 100, "typeQ": "gr", "image": "assets/images/ingredients/pasta.avif"},
+      { "id": 5, "name": "Pollo", "calories": 239, "portion": 100, "typeQ": "gr", "image": "assets/images/ingredients/pollo.png"},
+      { "id": 6, "name": "Tortilla", "calories": 50, "portion": 1, "typeQ": "pz", "image": "assets/images/ingredients/tortilla.avif"},
+      { "id": 7, "name": "Aceite", "calories": 400, "portion": 100, "typeQ": "ml", "image": "assets/images/ingredients/aceite.webp"},
+      { "id": 8, "name": "Queso para derretir", "calories": 431, "portion": 100, "typeQ": "gr", "image": "assets/images/ingredients/queso.jpg"}
+    ],
+  
+    "recipes": [
+      {
+        "id": 1,
+        "name": "Flautas de pollo",
+        "image": "assets/images/recepies/flautas.webp",
+        "instructions": "Cocina 200g de pollo, agrega el pollo desebrado en tortilla y envuelve, y dora la tortilla en aceite",
+        "ingredients": [
+          { "ingredientId": 5, "quantity": "200" },
+          { "ingredientId": 6, "quantity": "4" },
+          { "ingredientId": 7, "quantity": "2" }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Quesadillas",
+        "image": "assets/images/recepies/quesadillas.webp",
+        "instructions": "Agrega jamon y queso a la tortilla y calienta",
+        "ingredients": [
+          { "ingredientId": 1, "quantity": "100" },
+          { "ingredientId": 6, "quantity": "4" },
+          { "ingredientId": 7, "quantity": "2" }
+        ]
+      },{
+        "id": 3,
+        "name": "espagueti",
+        "image": "assets/images/recepies/espagueti.avif",
+        "instructions": "Prepara salsa de tomate, cocina la pasta italiana y agrega la carne molida ",
+        "ingredients": [
+          { "ingredientId": 2, "quantity": "100" },
+          { "ingredientId": 3, "quantity": "200" },
+          { "ingredientId": 4, "quantity": "100" }
+        ]
+      }
+    ]
+  }
+  
